@@ -42,7 +42,9 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 rust-version.workspace = true
-description = "Image codec comparison and evaluation library"
+description = "Fair image codec comparison: supply encode/decode callbacks, get SSIMULACRA2/DSSIM/butteraugli scores, viewing-condition adjustments and reports"
+keywords = ["image", "codec", "benchmark", "quality", "metrics"]
+categories = ["multimedia::images", "development-tools::testing"]
 exclude = [
     "CLAUDE.md",
     "CONTEXT-HANDOFF.md",
